@@ -1,0 +1,341 @@
+*{
+   transition: background-color 0.3s ease,
+               color 0.3s ease;
+}
+:root{
+    --bg-color: rgb(209, 206, 206);
+    --text-color: black;
+    --card-bg: rgb(226,224,224);
+    --input-bg: rgb(246,244,244);
+}
+.darkmode{
+    --bg-color: #3a3939;
+    --text-color: #cebfbf;
+    --card-bg: #383737;
+    --input-bg: #1d1c1c;
+}
+body{
+    margin: 0px;
+    background-color: var(--bg-color);
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+}
+
+.newspaper-heading{
+    font-size: 40px;
+    word-spacing: normal;
+    text-align: center;
+    max-width: 100%;
+    padding: 1px;
+    letter-spacing: 20px;
+    font-weight: bold;
+    color:var(--text-color);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main-container{
+    max-width: 100%;
+    background-color: var(--input-bg);
+    color:var(--text-color);
+    border-radius: 9px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ul{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 10px;
+    list-style: none;
+    font-weight: bold;
+    font-size: 20px;
+    max-width: 100%;
+}
+li{
+    transition: 0.3s ease;
+}
+
+li:hover{
+    color: var(--text-color);
+    cursor: pointer;
+}
+
+.line-styling{
+    max-width: 96%;
+    color: var(--text-color);
+}
+.news-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.latestnews-heading{
+    font-size: 30px;
+   
+}
+#end{
+    padding: 10px;
+    display: block;
+}
+.search-container{
+    display: flex;
+    flex-direction: column;
+   
+    
+    width: 100%;
+    
+}
+.search-items{
+    width: 100%;
+   
+    align-items: center;
+}
+.search-wrapper{
+    width: 100%;
+     max-width: 500px;
+   
+}
+.searching-news{
+    display: flex;
+    align-items: center;
+    padding: 2px;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: var(--card-bg);
+   
+}
+.search-bar{
+    flex-grow: 1;
+    width: 100%;
+    font-size: 0.9rem;
+    padding: 12px;
+    outline:none;
+    background-color: var(--card-bg);
+    color:var(--text-color);
+    border: none;
+}
+
+
+.fa-search{
+    height: 25px;
+    width: 25px;
+    padding: 8px;
+   
+    cursor: pointer;
+    fill: var(--text-color);
+    background-color: var(--card-bg);
+}
+.news1{
+    background-color: var(--card-bg);
+    border-radius: 10px; 
+    cursor: pointer;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease,boxshadow 0.3s ease;
+}
+.news1:hover{
+    transform:scale(1.05);
+}
+.latestnews-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 1rem;
+    padding: 10px;
+}
+.headline{
+     font-size: 16px;
+    margin: 0;
+    padding: 3px;
+}
+.description-para{
+    font-size: 10px;
+    margin: 0;
+    color: var(--text-color);
+    padding: 3px;
+}
+.image-headline-design{
+    height: 220px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    
+}
+.link-below{
+    text-align: right;
+    
+}
+.active{
+    border-bottom: 2px solid var(--text-color);
+}
+.spinner-wrapper{
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-color: var(--bg-color);
+    transition: opacity 0.5s ease;
+}
+.spinner{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: 4px solid rgb(162, 161, 161);
+    border-left-color: rgb(100, 135, 231);
+    animation: spinner 1s ease-in-out infinite;
+}
+@keyframes spinner{
+    0%{
+        transform:rotate(0deg);
+    }
+    100%{
+        transform:rotate(360deg);
+    }
+}
+.date-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-color);
+    font-size: 12px;
+    padding-left: 4px;
+}
+
+
+    
+
+.theme-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 32px;
+    width: 32px;
+    border: 2px solid gray;
+    border-radius: 50px;
+    position: fixed;
+    top: 2%;
+    right: 2%;
+    fill: var(--text-color);
+    background-color: var(--card-bg);
+}
+
+.child1{
+    display: none;
+}
+
+.darkmode .child2{
+    display: none;
+}
+.darkmode .child1{
+    display: block;
+}
+
+
+#end{
+    height: 15vh;
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--card-bg);
+    border: 2px solid gray;
+    border-radius: 10px;
+}
+.endofnews{
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+.resultsbox ul{
+    border-top: 1px solid grey;
+
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 5px;    
+}
+.resultsbox ul li{
+    color: var(--text-color);
+    list-style: none;
+    cursor: pointer;
+   
+    padding: 9px;
+
+}
+.resultsbox li{
+    width: 100%;
+}
+.resultsbox ul li:hover{
+    background-color: var(--input-bg);
+    width: 95%;
+}
+@media (min-width:600px){
+
+.headline{
+    font-size: 16px;
+}
+.description-para{
+        font-size: 12px;
+}
+.main-container{
+    margin: 10px;
+}
+ .latestnews-heading{
+    font-size: 27px;
+   
+    
+}
+.latestnews-container{
+   
+    grid-template-columns: repeat(3,1fr);
+    
+}
+.search-container{
+    flex-direction: column;
+    justify-content: space-between;
+    
+}
+.search-bar{
+    width: 70%;
+}
+.search-items{
+    display: flex;
+    justify-content: space-between;
+}
+}
+
+@media (min-width:1024px) {
+    .newspaper-heading{
+        font-size: 40px;
+        letter-spacing: 13px;
+    }
+    .headline{
+    font-size: 18px;
+    }
+    .description-para{
+        font-size: 12px;
+    }
+    .news1{
+        flex-grow: 1;
+    }
+    .search-container{
+        display: flex;
+        
+        justify-content: space-between;
+    }
+    .search-bar-design{
+            top: 50%;
+    }
+   .latestnews-container{
+   
+    grid-template-columns: repeat(4,1fr);
+    
+}
+
+}
