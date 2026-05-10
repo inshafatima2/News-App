@@ -210,4 +210,7 @@ https://github.com
 Email:
 insha27fatima@gmail.com
 
+Live Demo:
+https://news-app-w001.netlify.app
+
 ---
